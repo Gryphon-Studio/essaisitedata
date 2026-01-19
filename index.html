@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>La Fine Aiguille - Retouches & Couture à Metz</title>
+    <meta name="description" content="Atelier de couture et retouches à Metz. La Fine Aiguille répare et ajuste vos vêtements : ourlets, robes de mariée, fermetures éclair. Travail soigné.">
+    
+    <meta property="og:title" content="La Fine Aiguille - Couturière à Metz">
+    <meta property="og:description" content="Besoin d'une retouche ? Découvrez notre atelier au cœur de Metz. Prix transparents et travail de qualité.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1512106375836-394cb5a0cb08?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "La Fine Aiguille",
+      "image": "https://images.unsplash.com/photo-1520006403909-838d6b92c22e",
+      "telephone": "0387000000",
+      "priceRange": "€€",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "12 Rue de la Couture",
+        "addressLocality": "Metz",
+        "postalCode": "57000",
+        "addressCountry": "FR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 49.1193,
+        "longitude": 6.1757
+      }
+    }
+    </script>
+
+    <style>
+        /* --- VARIABLES & RESET --- */
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #d4af37;
+            --bg-color: #f9f9f7;
+            --card-bg: #ffffff;
+            --text-color: #4a4a4a;
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Lato', sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: var(--font-body); background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; overflow-x: hidden; }
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+        ul { list-style: none; }
+
+        /* --- TYPOGRAPHY --- */
+        h1, h2, h3 { font-family: var(--font-heading); color: var(--primary-color); }
+        .section-title { font-size: 2.5rem; text-align: center; margin-bottom: 3rem; position: relative; padding-bottom: 1rem; }
+        .section-title::after { content: ''; display: block; width: 60px; height: 3px; background: var(--accent-color); margin: 10px auto 0; border-radius: 2px; }
+
+        /* --- HEADER --- */
+        header { position: fixed; top: 0; width: 100%; background: rgba(255, 255, 255, 0.95); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.05); z-index: 1000; }
+        .logo { font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; color: var(--primary-color); border-bottom: 2px dashed var(--accent-color); }
+        nav ul { display: flex; gap: 2rem; }
+        nav a { font-weight: 700; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; }
+        nav a:hover { color: var(--accent-color); }
+
+        /* --- HERO --- */
+        .hero { height: 90vh; background: linear-gradient(rgba(44, 62, 80, 0.6), rgba(44, 62, 80, 0.4)), url('https://images.unsplash.com/photo-1520006403909-838d6b92c22e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; background-attachment: fixed; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white; padding: 0 1rem; }
+        .hero h1 { font-size: 3.5rem; color: white; margin-bottom: 1rem; text-shadow: 0 2px 5px rgba(0,0,0,0.3); animation: fadeInDown 1s ease-out; }
+        .btn { padding: 1rem 2rem; background-color: var(--accent-color); color: white; font-weight: 700; border-radius: 50px; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4); margin-top: 2rem; display: inline-block; }
+        .btn:hover { background-color: #bfa345; transform: translateY(-2px); }
+
+        /* --- SECTIONS --- */
+        section { padding: 5rem 10%; }
+        
+        /* About */
+        .about-content { display: flex; align-items: center; gap: 4rem; flex-wrap: wrap; }
+        .about-text { flex: 1; }
+        .about-image { flex: 1; }
+        .about-image img { width: 100%; border-radius: 5px; box-shadow: 20px 20px 0 var(--accent-color); }
+
+        /* Services Grid */
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        .service-card { background: var(--card-bg); padding: 2rem; border: 1px solid #eee; border-radius: 8px; text-align: center; transition: transform 0.3s ease; position: relative; }
+        .service-card:hover { transform: translateY(-5px); border-color: var(--accent-color); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+        .service-card h3 { margin-bottom: 0.5rem; font-size: 1.3rem; }
+        .service-desc { font-size: 0.9rem; color: #666; margin-bottom: 1rem; font-style: italic;}
+        .price-tag { display: inline-block; margin-top: 1rem; padding: 0.5rem 1.5rem; background: var(--bg-color); color: var(--primary-color); font-weight: 700; border-radius: 50px; border: 1px solid #ddd; }
+        
+        /* Loading State */
+        .loading-msg { text-align: center; width: 100%; color: var(--accent-color); font-style: italic; }
+
+        /* Avis */
+        .reviews-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        .review-card { background: var(--bg-color); padding: 2rem; border-radius: 8px; position: relative; }
+        .stars { color: var(--accent-color); margin-bottom: 1rem; }
+        
+        /* Footer */
+        footer { background-color: var(--primary-color); color: white; padding: 3rem 10%; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; font-size: 0.9rem; }
+        .footer-col h4 { font-family: var(--font-heading); color: var(--accent-color); margin-bottom: 1.5rem; font-size: 1.2rem; }
+        .copyright { grid-column: 1 / -1; text-align: center; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); opacity: 0.7; }
+
+        /* Animations */
+        @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* Mobile */
+        @media (max-width: 768px) { nav { display: none; } .about-content { flex-direction: column; } .hero h1 { font-size: 2.5rem; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">La Fine Aiguille</div>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#atelier">L'Atelier</a></li>
+                <li><a href="#tarifs">Prestations</a></li>
+                <li><a href="#avis">Avis</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="accueil" class="hero">
+        <h1>L'art de la retouche à Metz</h1>
+        <p>Expertise, précision et passion pour vos textiles.</p>
+        <a href="#contact" class="btn">Prendre Rendez-vous</a>
+    </section>
+
+    <section id="atelier">
+        <h2 class="section-title reveal">L'Atelier</h2>
+        <div class="about-content">
+            <div class="about-text reveal">
+                <p>Bienvenue chez <strong>La Fine Aiguille</strong>. Situé au cœur de Metz, notre atelier vous propose des services de retouche de haute qualité.</p>
+                <br>
+                <p>Nous comprenons l'importance de se sentir bien dans ses vêtements. C'est pourquoi nous traitons chaque demande avec le plus grand soin, qu'il s'agisse d'un simple ourlet ou de la transformation complète d'une robe de cérémonie.</p>
+            </div>
+            <div class="about-image reveal">
+                <img src="https://images.unsplash.com/photo-1512106375836-394cb5a0cb08?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Atelier de couture Metz">
+            </div>
+        </div>
+    </section>
+
+    <section id="tarifs" style="background-color: white;">
+        <h2 class="section-title reveal">Nos Tarifs</h2>
+        <p style="text-align: center; margin-bottom: 2rem; font-style:italic;">Mis à jour en temps réel depuis notre catalogue</p>
+        
+        <div id="services-container" class="services-grid reveal">
+            <p class="loading-msg">Chargement des prix en cours...</p>
+        </div>
+    </section>
+
+    <section id="avis">
+        <h2 class="section-title reveal">Avis Clients</h2>
+        <div class="reviews-container reveal">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Couturière très professionnelle et incroyablement gentille ! Elle m'a refait une robe de cérémonie, tout était parfait."</p>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Personne sympathique, ponctuelle et sachant travailler. Prix corrects. Mérite largement 5 étoiles."</p>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Travail bien réalisé ! Si vous êtes à la recherche d'une bonne couturière à Metz, allez-y sans hésiter !"</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-col">
+            <h4>La Fine Aiguille</h4>
+            <p>Atelier de retouche professionnel.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Horaires</h4>
+            <ul>
+                <li>Mar - Ven : 09h - 18h</li>
+                <li>Sam : 09h - 13h</li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+                <li>📍 12 Rue de la Couture, 57000 Metz</li>
+                <li>📞 03 87 00 00 00</li>
+            </ul>
+        </div>
+        <div class="copyright">
+            &copy; 2024 La Fine Aiguille - Site Web par votre agence.
+        </div>
+    </footer>
+
+    <script>
+        // 1. ANIMATION SCROLL REVEAL
+        window.addEventListener('scroll', reveal);
+        function reveal() {
+            var reveals = document.querySelectorAll('.reveal');
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var revealTop = reveals[i].getBoundingClientRect().top;
+                if (revealTop < windowHeight - 100) {
+                    reveals[i].classList.add('active');
+                }
+            }
+        }
+        reveal(); // Déclenchement initial
+
+        // 2. RECUPERATION DES PRIX DEPUIS GOOGLE SHEET (CSV)
+        async function loadPrices() {
+            // Ton lien CSV spécifique
+            const csvUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTidPlOffjha8QiUlwgdmPkmJR6I7RhOo2dlDrDPVoHpL3sLlDUOzfOj_-quONA0NPW60EePjruWNQw/pub?output=csv';
+            
+            try {
+                const response = await fetch(csvUrl);
+                
+                if (!response.ok) throw new Error("Problème de connexion au fichier prix");
+                
+                const data = await response.text();
+                
+                // On sépare par ligne (\n)
+                // .slice(1) sert à enlever la première ligne (les titres des colonnes)
+                const rows = data.split(/\r?\n/).slice(1);
+                
+                const container = document.getElementById('services-container');
+                container.innerHTML = ''; // Efface le message de chargement
+
+                // Boucle sur chaque ligne
+                rows.forEach(row => {
+                    // On vérifie que la ligne n'est pas vide
+                    if(row.trim() === '') return;
+
+                    // On sépare par virgule (format CSV standard)
+                    // Attention : cela suppose qu'il n'y a pas de virgule DANS le texte du service
+                    const columns = row.split(',');
+
+                    if (columns.length >= 2) {
+                        // Nettoyage des guillemets éventuels ajoutés par Google Sheet
+                        const serviceName = columns[0].replace(/^"|"$/g, ''); 
+                        const price = columns[1].replace(/^"|"$/g, '');
+
+                        const card = `
+                            <div class="service-card">
+                                <h3>${serviceName}</h3>
+                                <p class="service-desc">Service professionnel</p>
+                                <span class="price-tag">${price}</span>
+                            </div>
+                        `;
+                        container.innerHTML += card;
+                    }
+                });
+
+            } catch (error) {
+                console.error("Erreur:", error);
+                document.getElementById('services-container').innerHTML = 
+                    '<p style="text-align:center; color:red;">Impossible de charger les tarifs pour le moment. Veuillez nous contacter.</p>';
+            }
+        }
+
+        // Lancer le chargement des prix
+        window.addEventListener('DOMContentLoaded', loadPrices);
+    </script>
+</body>
+</html>
